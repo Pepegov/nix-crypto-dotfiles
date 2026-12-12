@@ -178,7 +178,9 @@
       <?xml version="1.0" encoding="UTF-8"?>
       <channel name="xfce4-keyboard-shortcuts" version="1.0">
         <property name="commands" type="empty">
-          <property name="custom" type="empty">
+          <property name="default" type="empty">
+            <property name="Super_L" type="string" value="xfce4-popup-whiskermenu"/>
+            <property name="Super_R" type="string" value="xfce4-popup-whiskermenu"/>
             <property name="&lt;Super&gt;Return" type="string" value="xfce4-terminal"/>
           </property>
         </property>

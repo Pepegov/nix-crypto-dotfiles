@@ -32,3 +32,5 @@ LUKS encrypts storage at rest. It does not hide the contents of an unlocked VM f
 ## Secrets rule
 
 Never place seeds, private keys, recovery material, exchange credentials, API keys, 2FA recovery codes, LUKS passphrases, password-manager secrets, or authentication secrets in Nix, the Nix store, Git, flake inputs, declarative environment variables, or committed scripts. The repository can be public only if this rule is maintained.
+
+XFCE Screenshooter can save images inside the guest. Keep secrets out of screenshots, and treat captures that show balances or transaction details as sensitive.

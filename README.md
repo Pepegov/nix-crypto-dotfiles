@@ -28,7 +28,9 @@ SECURITY.md                       security boundary and limitations
 HOST-CHECKLIST.md                 libvirt/virt-manager configuration checklist
 ```
 
-XFCE is chosen because it is a conventional, maintained Xorg desktop with a smaller scope than GNOME. It is more dependable in a standard virt-manager graphics setup than an unusual minimalist compositor. The configuration retains Mousepad as a small local text editor, removes its document/media viewers and screenshot utility, keeps the screen locker, and disables removable-media services. Do not use Mousepad for seeds, passwords, recovery material, or other secrets.
+XFCE is chosen because it is a conventional, maintained Xorg desktop with a smaller scope than GNOME. It is more dependable in a standard virt-manager graphics setup than an unusual minimalist compositor. The configuration retains Mousepad as a small local text editor, keeps the screen locker, excludes document and media viewers, and disables removable-media services. Do not use Mousepad for seeds, passwords, recovery material, or other secrets.
+
+Print takes a screenshot using XFCE Screenshooter. With the Home Manager profile applied, tapping Super opens Whisker Menu and Super+Enter opens the terminal.
 
 An ACPI shutdown request from virt-manager or libvirt powers off the guest through `systemd-logind`, including during an active XFCE session. It does not require the QEMU guest agent.
 

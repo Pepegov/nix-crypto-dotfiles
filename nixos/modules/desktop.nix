@@ -13,13 +13,11 @@
   # the XFCE session is active.
   services.logind.settings.Login.HandlePowerKey = "poweroff";
 
-  # Keep the conventional XFCE session but leave document/media viewers and
-  # screenshot tools out of this purpose-specific VM. Mousepad is retained as
-  # the small local text editor for notes that contain no secrets.
+  # Leave document/media viewers out of this purpose-specific VM.
+  # Mousepad is retained for local notes that contain no secrets.
   environment.xfce.excludePackages = with pkgs; [
     parole
     ristretto
-    xfce4-screenshooter
     xfce4-taskmanager
   ];
 }
